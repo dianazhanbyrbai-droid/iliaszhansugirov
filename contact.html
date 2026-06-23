@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Байланыс – Ілияс Жансүгіров</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Serif+4:wght@300;400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-kz">ІЖ</span>
+        <span class="logo-text">Ілияс Жансүгіров</span>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Мәзірді ашу">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html">Басты бет</a></li>
+          <li><a href="about.html">Өмірбаяны</a></li>
+          <li><a href="works.html">Шығармалары</a></li>
+          <li><a href="gallery.html">Галерея</a></li>
+          <li><a href="contact.html" class="active">Байланыс</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Түнгі режим">🌙</button>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="hero-eyebrow">Бізбен хабарласыңыз</p>
+      <h1>Байланыс</h1>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <div class="contact-layout">
+
+        <!-- FORM -->
+        <div class="contact-form-wrap">
+          <h2 class="section-title">Пікір қалдырыңыз</h2>
+          <p>Ілияс Жансүгіровтің шығармашылығы туралы пікіріңізді бізбен бөлісіңіз немесе сұрақ қойыңыз.</p>
+
+          <div id="formSuccess" class="form-success" style="display:none;">
+            ✅ Хабарламаңыз жіберілді! Рахмет!
+          </div>
+
+          <div class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Атыңыз *</label>
+              <input type="text" id="name" placeholder="Толық атыңызды енгізіңіз" />
+              <span class="field-error" id="nameError"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" placeholder="example@mail.com" />
+              <span class="field-error" id="emailError"></span>
+            </div>
+            <div class="form-group">
+              <label for="subject">Тақырып</label>
+              <select id="subject">
+                <option value="">Тақырып таңдаңыз</option>
+                <option value="about">Өмірбаяны туралы</option>
+                <option value="works">Шығармалары туралы</option>
+                <option value="kulager">«Құлагер» поэмасы</option>
+                <option value="other">Басқа</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Хабарлама *</label>
+              <textarea id="message" rows="5" placeholder="Пікіріңізді жазыңыз..."></textarea>
+              <span class="field-error" id="messageError"></span>
+            </div>
+            <button class="btn-primary" onclick="submitForm()">Жіберу</button>
+          </div>
+        </div>
+
+        <!-- INFO -->
+        <div class="contact-info">
+          <h2 class="section-title">Пайдаланылған әдебиеттер</h2>
+          <div class="source-list">
+            <div class="source-item">
+              <span class="source-num">01</span>
+              <div>
+                <strong>Жансүгіров І.</strong>
+                <p>Шығармалар жинағы. 3 томдық. — Алматы: Жазушы, 1987.</p>
+              </div>
+            </div>
+            <div class="source-item">
+              <span class="source-num">02</span>
+              <div>
+                <strong>Қазақ Совет Энциклопедиясы</strong>
+                <p>«Ілияс Жансүгіров» мақаласы. — Алматы, 1975.</p>
+              </div>
+            </div>
+            <div class="source-item">
+              <span class="source-num">03</span>
+              <div>
+                <strong>Нұрқатов А.</strong>
+                <p>Ілияс Жансүгіров — ақын және прозашы. — Алматы: Ғылым, 1966.</p>
+              </div>
+            </div>
+            <div class="source-item">
+              <span class="source-num">04</span>
+              <div>
+                <strong>Wikipedia</strong>
+                <p>«Ілияс Жансүгіров» — Қазақша Уикипедия. <a href="https://kk.wikipedia.org" target="_blank">kk.wikipedia.org</a></p>
+              </div>
+            </div>
+            <div class="source-item">
+              <span class="source-num">05</span>
+              <div>
+                <strong>e-history.kz</strong>
+                <p>Қазақстанның тарихи порталы. <a href="https://e-history.kz" target="_blank">e-history.kz</a></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="readme-block" style="margin-top:2rem;">
+            <h3>Жоба туралы</h3>
+            <p>Бұл веб-сайт студенттік практикалық жұмыс ретінде дайындалды. Мақсат — Ілияс Жансүгіровтің бай мұрасын жас ұрпаққа жеткізу.</p>
+            <p><strong>Технологиялар:</strong> HTML5, CSS3, JavaScript</p>
+            <p><strong>Жоба:</strong> GitHub · InfinityFree хостингі</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-kz">ІЖ</span>
+        <p>Ілияс Жансүгіров<br /><small>1894 – 1938</small></p>
+      </div>
+      <nav class="footer-nav">
+        <a href="index.html">Басты бет</a>
+        <a href="about.html">Өмірбаяны</a>
+        <a href="works.html">Шығармалары</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="contact.html">Байланыс</a>
+      </nav>
+      <p class="footer-copy">© 2025 Студенттік жоба. Барлық деректер ашық дерекнамалардан алынды.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" onclick="scrollToTop()" aria-label="Жоғарыға">↑</button>
+  <script src="js/script.js"></script>
+</body>
+</html>

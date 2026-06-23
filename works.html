@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Шығармалары – Ілияс Жансүгіров</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Serif+4:wght@300;400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-kz">ІЖ</span>
+        <span class="logo-text">Ілияс Жансүгіров</span>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Мәзірді ашу">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html">Басты бет</a></li>
+          <li><a href="about.html">Өмірбаяны</a></li>
+          <li><a href="works.html" class="active">Шығармалары</a></li>
+          <li><a href="gallery.html">Галерея</a></li>
+          <li><a href="contact.html">Байланыс</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Түнгі режим">🌙</button>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="hero-eyebrow">Жансүгіровтің мұрасы</p>
+      <h1>Шығармалары</h1>
+    </div>
+  </section>
+
+  <main>
+
+    <!-- FILTER TABS -->
+    <div class="filter-bar">
+      <div class="container">
+        <button class="filter-btn active" onclick="filterWorks('all')">Барлығы</button>
+        <button class="filter-btn" onclick="filterWorks('poem')">Поэмалар</button>
+        <button class="filter-btn" onclick="filterWorks('lyric')">Лирика</button>
+        <button class="filter-btn" onclick="filterWorks('prose')">Проза</button>
+        <button class="filter-btn" onclick="filterWorks('drama')">Драматургия</button>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+
+        <!-- KULAGER - featured -->
+        <div class="work-featured" data-category="poem">
+          <div class="wf-text">
+            <span class="wf-tag">Поэма · 1936</span>
+            <h2>«Құлагер»</h2>
+            <p class="wf-lead">Жансүгіровтің ең атақты туындысы — қазақ поэзиясының асыл қазынасы. Поэма ақын Ақан серінің жүлделі жылқысы Құлагердің жоғалуына байланысты жазылған.</p>
+            <p>Поэмада ат пен адамның достығы, жоғалту ауруы, өмір мен өлім тақырыптары тереңдеп өрнектелген. Шығарма лиризмі мен трагедиялық пафосымен ерекшеленеді. «Құлагер» — тек жылқы туралы ғана емес, ол — халықтың азаттығы мен рухани байлығын жырлаған символдық туынды.</p>
+            <div class="poem-excerpt">
+              <p><em>«Ат жоқ па екен Құлагердей дүниеде,<br />
+              Ер жоқ па екен Ақансердей күниеде?<br />
+              Мұны тауып айта алмаймын, іздесем де,<br />
+              Сұрасам да — жауап жоқ бір күниеде...»</em></p>
+            </div>
+          </div>
+          <div class="wf-visual">
+            <div class="work-visual-block">
+              <span>🐎</span>
+              <p>«Құлагер»<br />1936</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- WORKS GRID -->
+        <div class="works-full-grid">
+
+          <div class="wg-card" data-category="poem">
+            <span class="wg-tag">Поэма</span>
+            <h3>«Дала»</h3>
+            <p class="wg-year">1930</p>
+            <p>Қазақ даласының кереметін жырлаған лирикалық поэма. Табиғат пен адам жанының үйлесімі.</p>
+          </div>
+
+          <div class="wg-card" data-category="poem">
+            <span class="wg-tag">Поэма</span>
+            <h3>«Күй»</h3>
+            <p class="wg-year">1928</p>
+            <p>Домбыра күйінің сырын ашатын, қазақ музыкасының рухын жырлайтын поэтикалық туынды.</p>
+          </div>
+
+          <div class="wg-card" data-category="poem">
+            <span class="wg-tag">Поэма</span>
+            <h3>«Жетісу суреттері»</h3>
+            <p class="wg-year">1925</p>
+            <p>Туған өлке — Жетісу жерінің табиғаты мен халқын суреттейтін сазды поэма.</p>
+          </div>
+
+          <div class="wg-card" data-category="lyric">
+            <span class="wg-tag">Лирика</span>
+            <h3>«Туған жер»</h3>
+            <p class="wg-year">1924</p>
+            <p>Отанға деген сүйіспеншілікті, туған жерге деген сағынышты жеткізетін лирикалық өлең.</p>
+          </div>
+
+          <div class="wg-card" data-category="lyric">
+            <span class="wg-tag">Лирика</span>
+            <h3>«Ән»</h3>
+            <p class="wg-year">1926</p>
+            <p>Музыка мен поэзияның тоғысқан жерінде дүниеге келген жарасымды лирикалық туынды.</p>
+          </div>
+
+          <div class="wg-card" data-category="lyric">
+            <span class="wg-tag">Лирика</span>
+            <h3>«Табиғат»</h3>
+            <p class="wg-year">1929</p>
+            <p>Жансүгіровтің табиғат лирикасы — дала, тау, өзен бейнелері арқылы тіршіліктің мәнін іздеу.</p>
+          </div>
+
+          <div class="wg-card" data-category="prose">
+            <span class="wg-tag">Проза</span>
+            <h3>«Жат елде»</h3>
+            <p class="wg-year">1927</p>
+            <p>Өзгенің жерінде жүрген қазақтың мұңы мен үміті туралы реалистік әңгіме.</p>
+          </div>
+
+          <div class="wg-card" data-category="prose">
+            <span class="wg-tag">Проза</span>
+            <h3>Очерктер жинағы</h3>
+            <p class="wg-year">1925–1935</p>
+            <p>Дала тұрмысын, жаңа дәуір адамдарын суреттейтін публицистикалық очерктер.</p>
+          </div>
+
+          <div class="wg-card" data-category="drama">
+            <span class="wg-tag">Драматургия</span>
+            <h3>«Исатай–Махамбет»</h3>
+            <p class="wg-year">1936</p>
+            <p>Халық батырлары Исатай мен Махамбет туралы тарихи драма. Ерлік пен азаттық тақырыбы.</p>
+          </div>
+
+          <div class="wg-card" data-category="drama">
+            <span class="wg-tag">Аударма</span>
+            <h3>Орыс классикасы аудармалары</h3>
+            <p class="wg-year">1930-е</p>
+            <p>Пушкин, Лермонтов шығармаларын қазақ тіліне аударды. Екі мәдениеттің алтын көпірі.</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- QUOTE SECTION -->
+    <section class="quote-section">
+      <div class="container">
+        <div class="big-quote">
+          <blockquote>«Поэзия — халықтың жаны, ал халықтың жаны — мәңгілік»</blockquote>
+          <cite>— Ілияс Жансүгіров</cite>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-kz">ІЖ</span>
+        <p>Ілияс Жансүгіров<br /><small>1894 – 1938</small></p>
+      </div>
+      <nav class="footer-nav">
+        <a href="index.html">Басты бет</a>
+        <a href="about.html">Өмірбаяны</a>
+        <a href="works.html">Шығармалары</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="contact.html">Байланыс</a>
+      </nav>
+      <p class="footer-copy">© 2025 Студенттік жоба. Барлық деректер ашық дерекнамалардан алынды.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" onclick="scrollToTop()" aria-label="Жоғарыға">↑</button>
+  <script src="js/script.js"></script>
+</body>
+</html>

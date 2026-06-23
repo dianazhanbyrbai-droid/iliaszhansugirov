@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Галерея – Ілияс Жансүгіров</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Serif+4:wght@300;400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-kz">ІЖ</span>
+        <span class="logo-text">Ілияс Жансүгіров</span>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Мәзірді ашу">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html">Басты бет</a></li>
+          <li><a href="about.html">Өмірбаяны</a></li>
+          <li><a href="works.html">Шығармалары</a></li>
+          <li><a href="gallery.html" class="active">Галерея</a></li>
+          <li><a href="contact.html">Байланыс</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Түнгі режим">🌙</button>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="hero-eyebrow">Суреттер мен деректер</p>
+      <h1>Галерея</h1>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+
+      <!-- SLIDER -->
+      <h2 class="section-title">Дәйексөздер слайдері</h2>
+      <div class="slider-container">
+        <div class="slider-track" id="sliderTrack">
+          <div class="slide">
+            <blockquote>«Жүрек — поэзияның бесігі, сезім — оның анасы»</blockquote>
+            <cite>— Ілияс Жансүгіров</cite>
+          </div>
+          <div class="slide">
+            <blockquote>«Ат жоқ па екен Құлагердей дүниеде, Ер жоқ па екен Ақансердей күниеде?»</blockquote>
+            <cite>— «Құлагер» поэмасынан</cite>
+          </div>
+          <div class="slide">
+            <blockquote>«Поэзия — халықтың жаны, ал халықтың жаны — мәңгілік»</blockquote>
+            <cite>— Ілияс Жансүгіров</cite>
+          </div>
+          <div class="slide">
+            <blockquote>«Дала — менің анам, жел — менің сырласым»</blockquote>
+            <cite>— «Дала» поэмасынан</cite>
+          </div>
+        </div>
+        <div class="slider-controls">
+          <button onclick="prevSlide()" class="sl-btn">←</button>
+          <div class="slider-dots" id="sliderDots"></div>
+          <button onclick="nextSlide()" class="sl-btn">→</button>
+        </div>
+      </div>
+
+      <!-- FACT CARDS -->
+      <h2 class="section-title" style="margin-top:3rem;">Қызықты деректер</h2>
+      <div class="facts-grid">
+        <div class="fact-card">
+          <div class="fc-icon">🎓</div>
+          <h3>Өзін-өзі оқыды</h3>
+          <p>Жансүгіров ауыл мектебінен басқа ресми жоғары білім алмаса да, кең ауқымды білімі мен шебер тілімен таң қалдырды.</p>
+        </div>
+        <div class="fact-card">
+          <div class="fc-icon">📰</div>
+          <h3>Журналист</h3>
+          <p>Ол «Лениншіл жас» және «Еңбекші қазақ» газеттерінде белсенді жұмыс істеп, журналистикамен де айналысты.</p>
+        </div>
+        <div class="fact-card">
+          <div class="fc-icon">🌍</div>
+          <h3>Аудармашы</h3>
+          <p>Пушкин, Лермонтов, Горький сынды орыс классиктерін қазақ тіліне аударды.</p>
+        </div>
+        <div class="fact-card">
+          <div class="fc-icon">🏆</div>
+          <h3>Ақталды</h3>
+          <p>1957 жылы ресми ақталып, шығармалары мектеп бағдарламасына енгізілді. Оның есімі мектептерге, көшелерге берілді.</p>
+        </div>
+        <div class="fact-card">
+          <div class="fc-icon">🎭</div>
+          <h3>Драматург</h3>
+          <p>«Исатай–Махамбет» тарихи драмасы қазақ театрларында ондаған жыл бойы қойылды.</p>
+        </div>
+        <div class="fact-card">
+          <div class="fc-icon">🐎</div>
+          <h3>«Құлагер» — символ</h3>
+          <p>«Құлагер» поэмасы тек атақты ат туралы ғана емес — ол халықтың азаттығы мен рухының символы ретінде оқылады.</p>
+        </div>
+      </div>
+
+      <!-- GALLERY GRID (placeholder images) -->
+      <h2 class="section-title" style="margin-top:3rem;">Суреттер галереясы</h2>
+      <p style="margin-bottom:1.5rem; color: var(--text-muted);">Ескерту: Нақты тарихи фотосуреттерді Wikipedia немесе ұлттық мұрағаттардан алуға болады.</p>
+      <div class="gallery-grid">
+        <div class="gallery-item" onclick="openGalleryModal(0)">
+          <div class="gallery-placeholder gp-1">
+            <span>Ақын портреті</span>
+          </div>
+          <p>Ілияс Жансүгіров, 1930-жылдар</p>
+        </div>
+        <div class="gallery-item" onclick="openGalleryModal(1)">
+          <div class="gallery-placeholder gp-2">
+            <span>Туған жер</span>
+          </div>
+          <p>Жетісу өңірі — туған жері</p>
+        </div>
+        <div class="gallery-item" onclick="openGalleryModal(2)">
+          <div class="gallery-placeholder gp-3">
+            <span>Кітап мұқабасы</span>
+          </div>
+          <p>«Құлагер» поэмасының басылымы</p>
+        </div>
+        <div class="gallery-item" onclick="openGalleryModal(3)">
+          <div class="gallery-placeholder gp-4">
+            <span>Дала табиғаты</span>
+          </div>
+          <p>Жансүгіров жырлаған қазақ даласы</p>
+        </div>
+        <div class="gallery-item" onclick="openGalleryModal(4)">
+          <div class="gallery-placeholder gp-5">
+            <span>Мұрағат</span>
+          </div>
+          <p>Архивтік материалдар</p>
+        </div>
+        <div class="gallery-item" onclick="openGalleryModal(5)">
+          <div class="gallery-placeholder gp-6">
+            <span>Ескерткіш</span>
+          </div>
+          <p>Жансүгіровке арналған ескерткіш</p>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Gallery Modal -->
+  <div class="modal-overlay" id="galleryModalOverlay" onclick="closeGalleryModal()">
+    <div class="modal-box gallery-modal-box" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeGalleryModal()">✕</button>
+      <div id="galleryModalContent"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-kz">ІЖ</span>
+        <p>Ілияс Жансүгіров<br /><small>1894 – 1938</small></p>
+      </div>
+      <nav class="footer-nav">
+        <a href="index.html">Басты бет</a>
+        <a href="about.html">Өмірбаяны</a>
+        <a href="works.html">Шығармалары</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="contact.html">Байланыс</a>
+      </nav>
+      <p class="footer-copy">© 2025 Студенттік жоба. Барлық деректер ашық дерекнамалардан алынды.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" onclick="scrollToTop()" aria-label="Жоғарыға">↑</button>
+  <script src="js/script.js"></script>
+</body>
+</html>
